@@ -1,0 +1,142 @@
+import { Match } from "@/lib/types";
+
+export const matches: Match[] = [
+  { id: 1, courtId: 1, date: "2026-04-06", time: "18:00", categoria: "1ª", status: "confirmado", players: [
+    { id: 1, nombre: "Carlos", apellido: "Hernández", categoria: "1ª", confirmed: true },
+    { id: 2, nombre: "Miguel", apellido: "Pérez", categoria: "1ª", confirmed: true },
+    { id: 3, nombre: "Alejandro", apellido: "Ramos", categoria: "1ª", confirmed: true },
+    { id: 4, nombre: "David", apellido: "García", categoria: "1ª", confirmed: true },
+  ], substitute: { id: 5, nombre: "Fernando", apellido: "Gil", categoria: "1ª", confirmed: true } },
+  { id: 2, courtId: 2, date: "2026-04-06", time: "19:30", categoria: "2ª", status: "confirmado", players: [
+    { id: 13, nombre: "Laura", apellido: "Méndez", categoria: "2ª", confirmed: true },
+    { id: 14, nombre: "Ana", apellido: "Rodríguez", categoria: "2ª", confirmed: true },
+    { id: 15, nombre: "Pedro", apellido: "Santana", categoria: "2ª", confirmed: true },
+    { id: 16, nombre: "Roberto", apellido: "Díaz", categoria: "2ª", confirmed: true },
+  ] },
+  { id: 3, courtId: 3, date: "2026-04-06", time: "18:00", categoria: "3ª", status: "confirmado", players: [
+    { id: 37, nombre: "Marta", apellido: "López", categoria: "3ª", confirmed: true },
+    { id: 38, nombre: "Elena", apellido: "Vega", categoria: "3ª", confirmed: true },
+    { id: 39, nombre: "Javier", apellido: "Ruiz", categoria: "3ª", confirmed: true },
+    { id: 40, nombre: "Antonio", apellido: "Fernández", categoria: "3ª", confirmed: true },
+  ] },
+  { id: 4, courtId: 4, date: "2026-04-06", time: "19:30", categoria: "1ª", status: "confirmado", players: [
+    { id: 6, nombre: "Pablo", apellido: "Navarro", categoria: "1ª", confirmed: true },
+    { id: 7, nombre: "Raúl", apellido: "Castro", categoria: "1ª", confirmed: true },
+    { id: 8, nombre: "Andrés", apellido: "Molina", categoria: "1ª", confirmed: true },
+    { id: 9, nombre: "Héctor", apellido: "Domínguez", categoria: "1ª", confirmed: true },
+  ] },
+  { id: 5, courtId: 5, date: "2026-04-06", time: "18:00", categoria: "2ª", status: "pendiente", players: [
+    { id: 17, nombre: "Cristina", apellido: "Alonso", categoria: "2ª", confirmed: true },
+    { id: 18, nombre: "Isabel", apellido: "Ferrer", categoria: "2ª", confirmed: true },
+    { id: 22, nombre: "Adrián", apellido: "González", categoria: "2ª", confirmed: false },
+    { id: 23, nombre: "Diego", apellido: "Martín", categoria: "2ª", confirmed: false },
+  ] },
+  { id: 6, courtId: 6, date: "2026-04-06", time: "19:30", categoria: "3ª", status: "confirmado", players: [
+    { id: 42, nombre: "Guillermo", apellido: "Santana", categoria: "3ª", confirmed: true },
+    { id: 43, nombre: "Paula", apellido: "Ramos", categoria: "3ª", confirmed: true },
+    { id: 47, nombre: "Silvia", apellido: "Marrero", categoria: "3ª", confirmed: true },
+    { id: 48, nombre: "Ángel", apellido: "Rivero", categoria: "3ª", confirmed: true },
+  ] },
+  { id: 7, courtId: 1, date: "2026-04-07", time: "18:00", categoria: "2ª", status: "confirmado", players: [
+    { id: 24, nombre: "Lucía", apellido: "Hernández", categoria: "2ª", confirmed: true },
+    { id: 25, nombre: "Carmen", apellido: "Pérez", categoria: "2ª", confirmed: true },
+    { id: 27, nombre: "Tomás", apellido: "Reyes", categoria: "2ª", confirmed: true },
+    { id: 28, nombre: "Patricia", apellido: "Suárez", categoria: "2ª", confirmed: true },
+  ], substitute: { id: 19, nombre: "Sofía", apellido: "Torres", categoria: "2ª", confirmed: true } },
+  { id: 8, courtId: 2, date: "2026-04-07", time: "19:30", categoria: "3ª", status: "pendiente", players: [
+    { id: 49, nombre: "Teresa", apellido: "Yanes", categoria: "3ª", confirmed: true },
+    { id: 50, nombre: "Rafael", apellido: "Arocha", categoria: "3ª", confirmed: false },
+    { id: 52, nombre: "Luis", apellido: "Mesa", categoria: "3ª", confirmed: true },
+    { id: 53, nombre: "Clara", apellido: "Guerra", categoria: "3ª", confirmed: false },
+  ] },
+  { id: 9, courtId: 3, date: "2026-04-07", time: "18:00", categoria: "4ª", status: "confirmado", players: [
+    { id: 65, nombre: "Natalia", apellido: "Báez", categoria: "4ª", confirmed: true },
+    { id: 66, nombre: "Jaime", apellido: "Hernández", categoria: "4ª", confirmed: true },
+    { id: 67, nombre: "Rocío", apellido: "Martín", categoria: "4ª", confirmed: true },
+    { id: 70, nombre: "Mateo", apellido: "Torres", categoria: "4ª", confirmed: true },
+  ] },
+  { id: 10, courtId: 4, date: "2026-04-07", time: "19:30", categoria: "1ª", status: "confirmado", players: [
+    { id: 1, nombre: "Carlos", apellido: "Hernández", categoria: "1ª", confirmed: true },
+    { id: 11, nombre: "Jorge", apellido: "Martín", categoria: "1ª", confirmed: true },
+    { id: 12, nombre: "Óscar", apellido: "Vega", categoria: "1ª", confirmed: true },
+    { id: 3, nombre: "Alejandro", apellido: "Ramos", categoria: "1ª", confirmed: true },
+  ] },
+  { id: 11, courtId: 5, date: "2026-04-07", time: "18:00", categoria: "2ª", status: "incompleto", players: [
+    { id: 29, nombre: "Alberto", apellido: "Benítez", categoria: "2ª", confirmed: true },
+    { id: 31, nombre: "Sara", apellido: "Padilla", categoria: "2ª", confirmed: true },
+    { id: 32, nombre: "Daniel", apellido: "Armas", categoria: "2ª", confirmed: true },
+    { id: 0, nombre: "", apellido: "Vacante", categoria: "2ª", confirmed: false },
+  ] },
+  { id: 12, courtId: 6, date: "2026-04-07", time: "19:30", categoria: "3ª", status: "confirmado", players: [
+    { id: 54, nombre: "Nicolás", apellido: "Negrín", categoria: "3ª", confirmed: true },
+    { id: 55, nombre: "Marina", apellido: "Perdomo", categoria: "3ª", confirmed: true },
+    { id: 57, nombre: "Alicia", apellido: "Quintero", categoria: "3ª", confirmed: true },
+    { id: 58, nombre: "Gonzalo", apellido: "Trujillo", categoria: "3ª", confirmed: true },
+  ] },
+  { id: 13, courtId: 1, date: "2026-04-08", time: "19:30", categoria: "2ª", status: "confirmado", players: [
+    { id: 33, nombre: "Eva", apellido: "Brito", categoria: "2ª", confirmed: true },
+    { id: 34, nombre: "Sergio", apellido: "Morales", categoria: "2ª", confirmed: true },
+    { id: 35, nombre: "Raquel", apellido: "González", categoria: "2ª", confirmed: true },
+    { id: 36, nombre: "Víctor", apellido: "Herrera", categoria: "2ª", confirmed: true },
+  ] },
+  { id: 14, courtId: 2, date: "2026-04-08", time: "18:00", categoria: "3ª", status: "pendiente", players: [
+    { id: 59, nombre: "Sandra", apellido: "Curbelo", categoria: "3ª", confirmed: true },
+    { id: 60, nombre: "Juan", apellido: "Gutiérrez", categoria: "3ª", confirmed: false },
+    { id: 61, nombre: "Pilar", apellido: "Concepción", categoria: "3ª", confirmed: true },
+    { id: 62, nombre: "Ignacio", apellido: "Roque", categoria: "3ª", confirmed: false },
+  ] },
+  { id: 15, courtId: 3, date: "2026-04-08", time: "19:30", categoria: "4ª", status: "confirmado", players: [
+    { id: 72, nombre: "Hugo", apellido: "Reyes", categoria: "4ª", confirmed: true },
+    { id: 74, nombre: "Samuel", apellido: "Padrón", categoria: "4ª", confirmed: true },
+    { id: 77, nombre: "Irene", apellido: "Rivero", categoria: "4ª", confirmed: true },
+    { id: 78, nombre: "Adriana", apellido: "Yanes", categoria: "4ª", confirmed: true },
+  ] },
+  { id: 16, courtId: 4, date: "2026-04-08", time: "18:00", categoria: "1ª", status: "confirmado", players: [
+    { id: 2, nombre: "Miguel", apellido: "Pérez", categoria: "1ª", confirmed: true },
+    { id: 4, nombre: "David", apellido: "García", categoria: "1ª", confirmed: true },
+    { id: 6, nombre: "Pablo", apellido: "Navarro", categoria: "1ª", confirmed: true },
+    { id: 8, nombre: "Andrés", apellido: "Molina", categoria: "1ª", confirmed: true },
+  ] },
+  { id: 17, courtId: 5, date: "2026-04-08", time: "19:30", categoria: "3ª", status: "incompleto", players: [
+    { id: 45, nombre: "Nuria", apellido: "Castro", categoria: "3ª", confirmed: true },
+    { id: 64, nombre: "Esteban", apellido: "Ortega", categoria: "3ª", confirmed: true },
+    { id: 0, nombre: "", apellido: "Vacante", categoria: "3ª", confirmed: false },
+    { id: 0, nombre: "", apellido: "Vacante", categoria: "3ª", confirmed: false },
+  ] },
+  { id: 18, courtId: 6, date: "2026-04-08", time: "18:00", categoria: "2ª", status: "pendiente", players: [
+    { id: 20, nombre: "Manuel", apellido: "Expósito", categoria: "2ª", confirmed: false },
+    { id: 22, nombre: "Adrián", apellido: "González", categoria: "2ª", confirmed: true },
+    { id: 23, nombre: "Diego", apellido: "Martín", categoria: "2ª", confirmed: true },
+    { id: 25, nombre: "Carmen", apellido: "Pérez", categoria: "2ª", confirmed: false },
+  ] },
+  { id: 19, courtId: 1, date: "2026-04-09", time: "18:00", categoria: "3ª", status: "pendiente", players: [
+    { id: 37, nombre: "Marta", apellido: "López", categoria: "3ª", confirmed: true },
+    { id: 44, nombre: "José", apellido: "Delgado", categoria: "3ª", confirmed: false },
+    { id: 47, nombre: "Silvia", apellido: "Marrero", categoria: "3ª", confirmed: true },
+    { id: 48, nombre: "Ángel", apellido: "Rivero", categoria: "3ª", confirmed: false },
+  ] },
+  { id: 20, courtId: 2, date: "2026-04-09", time: "19:30", categoria: "2ª", status: "confirmado", players: [
+    { id: 13, nombre: "Laura", apellido: "Méndez", categoria: "2ª", confirmed: true },
+    { id: 14, nombre: "Ana", apellido: "Rodríguez", categoria: "2ª", confirmed: true },
+    { id: 15, nombre: "Pedro", apellido: "Santana", categoria: "2ª", confirmed: true },
+    { id: 16, nombre: "Roberto", apellido: "Díaz", categoria: "2ª", confirmed: true },
+  ], substitute: { id: 19, nombre: "Sofía", apellido: "Torres", categoria: "2ª", confirmed: true } },
+  { id: 21, courtId: 3, date: "2026-04-09", time: "18:00", categoria: "1ª", status: "confirmado", players: [
+    { id: 1, nombre: "Carlos", apellido: "Hernández", categoria: "1ª", confirmed: true },
+    { id: 7, nombre: "Raúl", apellido: "Castro", categoria: "1ª", confirmed: true },
+    { id: 9, nombre: "Héctor", apellido: "Domínguez", categoria: "1ª", confirmed: true },
+    { id: 11, nombre: "Jorge", apellido: "Martín", categoria: "1ª", confirmed: true },
+  ] },
+  { id: 22, courtId: 4, date: "2026-04-09", time: "19:30", categoria: "4ª", status: "incompleto", players: [
+    { id: 65, nombre: "Natalia", apellido: "Báez", categoria: "4ª", confirmed: true },
+    { id: 69, nombre: "Inés", apellido: "Navarro", categoria: "4ª", confirmed: true },
+    { id: 71, nombre: "Valeria", apellido: "Alonso", categoria: "4ª", confirmed: true },
+    { id: 0, nombre: "", apellido: "Vacante", categoria: "4ª", confirmed: false },
+  ] },
+  { id: 23, courtId: 5, date: "2026-04-09", time: "18:00", categoria: "2ª", status: "confirmado", players: [
+    { id: 17, nombre: "Cristina", apellido: "Alonso", categoria: "2ª", confirmed: true },
+    { id: 18, nombre: "Isabel", apellido: "Ferrer", categoria: "2ª", confirmed: true },
+    { id: 24, nombre: "Lucía", apellido: "Hernández", categoria: "2ª", confirmed: true },
+    { id: 28, nombre: "Patricia", apellido: "Suárez", categoria: "2ª", confirmed: true },
+  ] },
+];
